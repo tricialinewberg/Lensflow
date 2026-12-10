@@ -175,3 +175,34 @@ html[data-contrast=high] .tracking-steps .complete .track-symbol,html[data-contr
 .lookup-view .demo-direct{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 16px;border:1px solid #176d70;border-radius:28px;background:#fff;color:#176d70;font-weight:650;text-decoration:none;text-align:center}
 .demo-direct svg{width:21px;height:21px;flex:none}
 html[data-contrast=high] .recent-order,html[data-contrast=high] .demo-direct{background:#000!important;color:#fff!important;border-color:#fff!important}
+
+/* Compact customer entry, without changing the approved tracking screen. */
+body[data-view=lookup] .top{padding:8px 14px;margin-top:8px;border-radius:20px}
+body[data-view=lookup] .top .brand{min-height:44px}
+body[data-view=lookup] .header-tools{gap:3px}
+body[data-view=lookup] .header-tools select{min-height:36px;padding-top:4px;padding-bottom:4px}
+body[data-view=lookup] .access-settings{margin-top:8px;margin-bottom:0}
+body[data-view=lookup] .access-trigger{box-shadow:none}
+.lookup-view{padding-top:14px;padding-bottom:24px}
+.lookup-heading{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.lookup-heading h1{font-size:clamp(1.7rem,5vw,2.4rem);margin:0;line-height:1.2}
+.lookup-view .lookup-heading .back-link{margin:0;align-self:center}
+.lookup-intro{color:var(--muted);font-size:1rem;line-height:1.45;margin:0 0 16px}
+.lookup-view .lookup-card{padding:20px;border-radius:22px;background:#fff}
+.lookup-view .lookup-card label{margin:14px 0 6px}
+.lookup-view .lookup-card label:first-child{margin-top:0}
+.lookup-view .lookup-card input:not([type=checkbox]){min-height:50px;font-size:1rem}
+.lookup-view .lookup-submit{margin-top:6px;min-height:52px!important;font-size:1rem}
+.lookup-view .form-error:empty{height:0;margin:0}
+.lookup-view .lookup-card .remember-choice{margin:8px 0 0;min-height:44px;font-size:.9rem}
+.lookup-view .receipt-help{margin:0}
+.lookup-view .receipt-help summary{min-height:44px;padding:8px 0;font-size:.9rem;text-decoration:none}
+.lookup-view .lookup-demo{border:0;border-radius:0;padding:0;background:transparent;box-shadow:none;margin-top:14px}
+.lookup-view .demo-direct{background:#ffffffb8;border-radius:16px;min-height:48px;font-size:.95rem}
+.lookup-view .other-examples{margin-top:2px}
+.lookup-view .other-examples summary{font-size:.85rem;text-align:center}
+.lookup-view .recent-order{padding:14px;margin-bottom:14px}
+@media(max-width:420px){.lookup-view .lookup-card{padding:16px}.lookup-view .lookup-intro{margin-bottom:12px}.lookup-view .lookup-demo{padding:0}}
+html[data-text-size="150"] .lookup-heading,html[data-text-size="200"] .lookup-heading{align-items:flex-start}
+html[data-text-size="200"] .lookup-heading h1{overflow-wrap:anywhere}
+html[data-contrast=high] .lookup-view .lookup-card{background:#000!important}
