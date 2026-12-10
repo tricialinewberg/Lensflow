@@ -56,3 +56,31 @@ html[data-contrast=high] body[data-role=home],html[data-contrast=high] body[data
 @media(max-width:350px){.glass-directory{grid-template-columns:1fr}.glass-directory-row:nth-child(3){margin-top:0}}
 html[data-text-size="150"] .glass-directory,html[data-text-size="200"] .glass-directory{grid-template-columns:1fr}html[data-text-size="150"] .glass-directory-row:nth-child(3),html[data-text-size="200"] .glass-directory-row:nth-child(3){margin-top:0}html[data-text-size="200"] .glass-hero .glass-hero-inner h1{font-size:2.2rem;overflow-wrap:anywhere}
 html[data-contrast=high] .glass-directory-row,html[data-contrast=high] .glass-directory-row+.glass-directory-row{background:#000!important;color:#fff!important;box-shadow:none}html[data-contrast=high] .glass-directory-row:nth-child(2):before{color:#fff}html[data-contrast=high] .lf-customer .back-link{background:#000;color:#ffdf69;border-color:#ffdf69}
+
+
+/* Revision 05: breathing room and compact accessibility disclosure */
+.top .brand{display:grid;place-items:center;min-width:56px;min-height:48px;padding:0 5px}
+.top .brand svg,body[data-role=home] .brand svg,body[data-role=customer] .brand svg{width:48px;height:40px}
+.access-settings{max-width:1200px;width:calc(100% - 32px);margin:12px auto 10px}
+.access-trigger{display:flex;align-items:center;justify-content:center;gap:10px;width:max-content;max-width:100%;min-height:44px;padding:8px 15px;border-radius:999px;background:#ffffffd9;border:1px solid #a4bfbb;color:#174e50;font-size:.9rem;font-weight:650;cursor:pointer;list-style:none;box-shadow:0 3px 14px #173c3e0a}
+.access-trigger::-webkit-details-marker{display:none}
+.access-trigger svg{width:21px;height:21px;flex-shrink:0}
+.access-trigger .access-chevron{width:16px;height:16px;margin-left:4px}
+.access-settings[open] .access-chevron{transform:rotate(180deg)}
+.access-settings[open] .access-bar,body[data-role=home] .access-settings[open] .access-bar,body[data-role=customer] .access-settings[open] .access-bar{margin:10px 0 0;width:100%;max-width:100%;padding:16px;justify-content:flex-start;gap:8px;background:#ffffffeb;border:1px solid #aac6c3;border-radius:20px;box-shadow:0 8px 24px #173c3e0c}
+.access-settings .access-bar strong,body[data-role=home] .access-settings .access-bar strong,body[data-role=customer] .access-settings .access-bar strong{width:100%;font-size:1rem}
+.access-settings:not([open]) .access-bar{display:none}
+.glass-home .glass-access{padding-top:52px;padding-bottom:30px}
+.glass-access .glass-section-head{margin-bottom:24px}
+.glass-directory{column-gap:22px;row-gap:28px}
+.glass-directory-row:nth-child(n+2){margin-top:32px}
+.glass-directory-row:nth-child(2):before{top:-34px}
+.glass-home .glass-bottom{padding-top:20px;padding-bottom:20px}
+.lf-customer button.back-link{display:grid;place-items:center;align-self:start;justify-self:start;box-sizing:border-box;padding:0;width:44px;height:44px;min-width:44px;min-height:44px;line-height:0;font-size:0;margin:0 0 18px}
+.lf-customer button.back-link:before{content:"";display:block;width:11px;height:11px;border-left:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:translateX(2px) rotate(45deg)}
+.lf-customer .customer-heading{margin:0 0 26px}
+html[data-contrast=high] .access-trigger,html[data-contrast=high] .access-settings[open] .access-bar{background:#000!important;color:#fff!important;border:1px solid #fff!important;box-shadow:none}
+html[data-contrast=high] .access-trigger svg{color:#ffdf69}
+@media(max-width:700px){.glass-home .glass-access{padding-top:40px;padding-left:4px;padding-right:4px}.glass-directory{column-gap:14px;row-gap:24px}.glass-directory-row:nth-child(n+2){margin-top:28px}.glass-directory-row:nth-child(2):before{top:-33px}.glass-access .glass-section-head{margin-bottom:20px}.glass-home .glass-bottom{padding-top:12px;padding-bottom:16px}}
+@media(max-width:350px){.glass-directory-row:nth-child(3){margin-top:0}}
+html[data-text-size="150"] .glass-directory-row:nth-child(3),html[data-text-size="200"] .glass-directory-row:nth-child(3){margin-top:0}
