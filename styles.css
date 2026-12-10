@@ -165,3 +165,13 @@ html[data-text-size="150"] .tracking-steps li:after,html[data-text-size="200"] .
 html[data-contrast=high] .tracking-card,html[data-contrast=high] .tracking-details,html[data-contrast=high] .tracking-next,html[data-contrast=high] .tracking-alert{background:#000!important;color:#fff!important;border-color:#fff!important}
 html[data-contrast=high] .track-symbol{background:#000;color:#fff;border-color:#fff}
 html[data-contrast=high] .tracking-steps .complete .track-symbol,html[data-contrast=high] .tracking-steps .active .track-symbol{background:#ffdf69;color:#000!important;border-color:#ffdf69}
+
+.lookup-view .lookup-card h2{font-size:1.2rem;margin:0 0 18px}
+.lookup-view .lookup-card .remember-choice{display:flex;align-items:center;gap:10px;font-size:.9rem;font-weight:500;line-height:1.4;min-height:44px;margin:8px 0}
+.lookup-view .lookup-card .remember-choice input{width:22px;height:22px;min-height:22px;flex:none;accent-color:#176d70}
+.lookup-view .recent-order{border:1px solid #a9c9c3;border-radius:20px;background:#e0f0ed;padding:18px;display:grid;gap:10px;margin-bottom:18px}
+.recent-order small,.recent-order strong{display:block}
+.recent-order .forget-order{font-size:.85rem;color:#405c60}
+.lookup-view .demo-direct{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 16px;border:1px solid #176d70;border-radius:28px;background:#fff;color:#176d70;font-weight:650;text-decoration:none;text-align:center}
+.demo-direct svg{width:21px;height:21px;flex:none}
+html[data-contrast=high] .recent-order,html[data-contrast=high] .demo-direct{background:#000!important;color:#fff!important;border-color:#fff!important}
