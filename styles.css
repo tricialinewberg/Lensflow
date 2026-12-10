@@ -88,3 +88,29 @@ html[data-text-size="150"] .glass-directory-row:nth-child(3),html[data-text-size
 /* Center back chevron independently of the text node. */
 .lf-customer button.back-link{position:relative;display:block;padding:0;font-size:0;line-height:0;text-indent:0;flex:none}
 .lf-customer button.back-link::before{position:absolute;top:50%;left:50%;margin:0;box-sizing:border-box;width:13px;height:13px;transform:translate(-35%,-50%) rotate(45deg);border-left:2.5px solid currentColor;border-bottom:2.5px solid currentColor;pointer-events:none}
+
+
+/* Customer lookup: one clear action, discreet field controls. */
+.lookup-view{max-width:540px}
+.lookup-view .customer-heading{margin-bottom:24px}
+.lookup-view .customer-heading h1{font-size:clamp(1.9rem,5vw,2.8rem);letter-spacing:-.04em}
+.lookup-view .lookup-card{padding:24px;display:block}
+.lookup-view .lookup-card label{margin:20px 0 8px}
+.lookup-view .lookup-card label:first-child{margin-top:0}
+.lookup-view .lookup-card input{width:100%;min-height:58px}
+.lookup-view .inline-code{position:relative;display:block}
+.lookup-view .inline-code input{padding-right:58px}
+.lookup-view .inline-code .code-toggle{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:44px;height:44px;min-height:44px;padding:0;border:0;border-radius:10px;display:grid;place-items:center;color:#405c60;background:transparent}
+.lookup-view .code-toggle svg{width:24px;height:24px}
+.lookup-view .code-toggle[aria-pressed=true] .eye-slash{display:none}
+.lookup-view .receipt-help{margin:14px 0 0;padding:0;border:0}
+.lookup-view .receipt-help summary{font-size:1rem;line-height:1.4;min-height:44px;padding:10px 0;text-decoration:underline;text-underline-offset:3px}
+.lookup-view .receipt-help p{font-size:1rem;line-height:1.6;color:var(--ink);margin:0 0 8px}
+.lookup-view .lookup-submit{margin-top:10px;min-height:60px!important}
+.lookup-view .lookup-demo{margin-top:26px;padding:18px 20px;background:transparent;border:1px dashed #a5c5c0;box-shadow:none}
+.lookup-view .lookup-demo strong{font-size:1rem}
+.lookup-view .lookup-demo p{font-size:.95rem;margin:5px 0 14px}
+.lookup-view .lookup-demo>button{font-size:1rem}
+.lookup-view .other-examples summary{font-size:.95rem}
+html[data-text-size="200"] .lookup-view .inline-code input{padding-right:54px}
+@media(max-width:420px){.lookup-view .lookup-card{padding:20px}.lookup-view .lookup-demo{padding:16px}}
