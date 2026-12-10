@@ -84,3 +84,7 @@ html[data-contrast=high] .access-trigger svg{color:#ffdf69}
 @media(max-width:700px){.glass-home .glass-access{padding-top:40px;padding-left:4px;padding-right:4px}.glass-directory{column-gap:14px;row-gap:24px}.glass-directory-row:nth-child(n+2){margin-top:28px}.glass-directory-row:nth-child(2):before{top:-33px}.glass-access .glass-section-head{margin-bottom:20px}.glass-home .glass-bottom{padding-top:12px;padding-bottom:16px}}
 @media(max-width:350px){.glass-directory-row:nth-child(3){margin-top:0}}
 html[data-text-size="150"] .glass-directory-row:nth-child(3),html[data-text-size="200"] .glass-directory-row:nth-child(3){margin-top:0}
+
+/* Center back chevron independently of the text node. */
+.lf-customer button.back-link{position:relative;display:block;padding:0;font-size:0;line-height:0;text-indent:0;flex:none}
+.lf-customer button.back-link::before{position:absolute;top:50%;left:50%;margin:0;box-sizing:border-box;width:13px;height:13px;transform:translate(-35%,-50%) rotate(45deg);border-left:2.5px solid currentColor;border-bottom:2.5px solid currentColor;pointer-events:none}
