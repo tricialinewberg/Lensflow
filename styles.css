@@ -114,3 +114,54 @@ html[data-text-size="150"] .glass-directory-row:nth-child(3),html[data-text-size
 .lookup-view .other-examples summary{font-size:.95rem}
 html[data-text-size="200"] .lookup-view .inline-code input{padding-right:54px}
 @media(max-width:420px){.lookup-view .lookup-card{padding:20px}.lookup-view .lookup-demo{padding:16px}}
+
+
+/* Compact customer tracking */
+.tracking-view{max-width:680px;display:grid;gap:16px;padding-top:20px}
+.tracking-heading{display:flex;align-items:center;gap:14px;min-width:0}
+.tracking-heading button.back-link{margin:0;align-self:center;flex:none}
+.tracking-heading h1{font-size:1.65rem;margin:0 0 4px;line-height:1.2}
+.tracking-heading p{font-size:.9rem;color:var(--muted);margin:0;overflow-wrap:anywhere}
+.tracking-card{background:linear-gradient(140deg,#fff,#e6f3ef);border:1px solid #a9c9c3;border-radius:24px;padding:24px;box-shadow:0 12px 36px #173c3e0c}
+.tracking-status-label{display:flex;align-items:center;gap:8px;font-size:.85rem;font-weight:650;color:#315e60;margin-bottom:12px}
+.tracking-status-label svg{width:21px;height:21px;flex:none}
+.tracking-card h2{font-size:1.6rem;line-height:1.18;margin:0 0 18px;letter-spacing:-.04em}
+.tracking-date{padding:12px 0;border-top:1px solid #b6cecb}
+.tracking-date span,.tracking-date strong{display:block}
+.tracking-date span{font-size:.95rem;color:#405c60}
+.tracking-date strong{font-size:2rem;line-height:1.18;letter-spacing:-.04em;margin:4px 0;color:#102d30}
+.tracking-date p{font-size:.9rem;margin:6px 0 0}
+.tracking-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0;margin:18px 0;gap:4px}
+.tracking-steps li{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;gap:4px;min-width:0}
+.tracking-steps li:not(:last-child):after{content:"";position:absolute;top:14px;left:calc(50% + 16px);width:calc(100% - 28px);height:2px;background:#a9c9c3}
+.tracking-steps li.complete:after{background:#176d70}
+.track-symbol{width:29px;height:29px;display:grid;place-items:center;border:2px solid #718a8c;border-radius:50%;background:#fff;color:#405c60;font-size:15px;font-weight:750}
+.tracking-steps .complete .track-symbol,.tracking-steps .active .track-symbol{background:#176d70;color:#fff;border-color:#176d70}
+.tracking-steps li strong{font-size:.77rem;line-height:1.25;overflow-wrap:anywhere}
+.tracking-steps li small{font-size:.7rem;line-height:1.25;color:#405c60}
+.tracking-next{padding:12px 14px;background:#ffffffc9;border-radius:13px;border:1px solid #c8dcda}
+.tracking-next span,.tracking-next strong{display:block}
+.tracking-next span{font-size:.85rem;color:#405c60}
+.tracking-next strong{font-size:1rem;margin-top:3px}
+.tracking-next p{font-size:.9rem;margin:4px 0 0}
+.tracking-updated{display:block;font-size:.78rem!important;margin-top:13px;color:#405c60}
+.tracking-warning{background:linear-gradient(140deg,#fff,#fff3da);border-color:#c5a16a}
+.tracking-warning .tracking-status-label{color:#78350f}
+.tracking-alert{background:#fff8e9;border:1px solid #c5a16a;border-radius:14px;padding:14px;margin:8px 0 16px;color:#63370c}
+.tracking-alert p{font-size:.95rem;margin:6px 0}
+.tracking-alert .contact-store{margin-top:8px;width:100%;min-height:44px}
+.tracking-ready{background:linear-gradient(140deg,#fff,#def3e7);border-color:#99c9ab}
+.tracking-details{border:1px solid #b6cecb;border-radius:18px;background:#fff;padding:0 16px}
+.tracking-details details+details{border-top:1px solid #c8dcda}
+.tracking-details summary{font-size:.95rem;padding:12px 0}
+.tracking-details p,.tracking-details li{font-size:.95rem}
+.tracking-demo{padding:4px 0;border-top:1px solid #b6cecb}
+.tracking-demo summary{font-size:.9rem}
+.tracking-demo button{width:100%;margin:5px 0;font-size:.9rem}
+@media(max-width:420px){.tracking-card{padding:18px}.tracking-view{padding-top:16px;gap:12px}.tracking-card h2{font-size:1.4rem}.tracking-date strong{font-size:1.85rem}}
+@media(max-width:350px){.tracking-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tracking-steps li:after{display:none}}
+html[data-text-size="150"] .tracking-steps,html[data-text-size="200"] .tracking-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+html[data-text-size="150"] .tracking-steps li:after,html[data-text-size="200"] .tracking-steps li:after{display:none}
+html[data-contrast=high] .tracking-card,html[data-contrast=high] .tracking-details,html[data-contrast=high] .tracking-next,html[data-contrast=high] .tracking-alert{background:#000!important;color:#fff!important;border-color:#fff!important}
+html[data-contrast=high] .track-symbol{background:#000;color:#fff;border-color:#fff}
+html[data-contrast=high] .tracking-steps .complete .track-symbol,html[data-contrast=high] .tracking-steps .active .track-symbol{background:#ffdf69;color:#000!important;border-color:#ffdf69}
