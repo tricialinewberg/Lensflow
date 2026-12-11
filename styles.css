@@ -579,3 +579,31 @@ html[data-contrast=high] .chat-history summary{color:#fff!important}
 @media(max-width:760px),(pointer:coarse){.service-grid{grid-template-columns:1fr}.service-thread{max-height:none;overflow:visible}.insight-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 html[data-text-size="200"] .service-grid,html[data-text-size="200"] .insight-metrics{grid-template-columns:1fr}
 html[data-contrast=high] .service-detail,html[data-contrast=high] .ticket-choice,html[data-contrast=high] .insight-metrics>div,html[data-contrast=high] .service-thread{background:#000!important;color:#fff!important;border-color:#fff!important}html[data-contrast=high] .insight-metrics strong{color:#fff!important}
+
+/* Retailer-facing product presentation */
+.buyer-value,.writing-showcase,.buyer-onboarding{margin:clamp(30px,6vw,64px) 0}
+.buyer-value h2,.writing-showcase h2,.buyer-onboarding h2{font-size:clamp(1.65rem,3.4vw,2.65rem);letter-spacing:-.045em;line-height:1.15;margin:0 0 12px}
+.buyer-value>p,.writing-showcase>p{max-width:65ch;color:#405c60;line-height:1.6}
+.buyer-benefits{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.buyer-benefits>div{border-top:3px solid #176d70;padding:14px 0}
+.buyer-benefits strong{color:#176d70;font-size:1.14rem}.buyer-benefits p{margin:8px 0 0;line-height:1.55}
+.writing-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 14px}
+.writing-tabs button{border-radius:999px;background:#fff;color:#176d70;border:1px solid #a9c9c3;min-height:44px;font-size:.85rem;padding:8px 14px}
+.writing-tabs button[aria-pressed=true]{background:#133e40;color:#fff;border-color:#133e40}
+.writing-comparison{display:grid;grid-template-columns:1fr 1.2fr;gap:10px;padding:18px;border:1px solid #b6cecb;border-radius:22px;background:#edf5f2;margin-bottom:14px}
+.writing-before,.writing-after{min-width:0;padding:16px;border-radius:14px;background:#fff}
+.writing-before{border:1px solid #c9d5d2}.writing-after{background:#d9f1e5;border:1px solid #a9cdbb;animation:writingIn .35s ease both}
+.writing-comparison small{display:block;font-weight:700;font-size:.76rem;color:#405c60}.writing-comparison p{margin:9px 0 0;line-height:1.55;color:#102d30}
+.writing-reason{grid-column:1/-1;padding:12px 2px 0;border-top:1px solid #b6cecb}.writing-reason strong{color:#176d70}
+@keyframes writingIn{from{opacity:.6;transform:translateY(5px)}to{opacity:1;transform:none}}
+.buyer-onboarding ol{list-style:none;counter-reset:onboarding;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:0;margin:22px 0}
+.buyer-onboarding li{counter-increment:onboarding;border-top:1px solid #b6cecb;padding:15px 0;min-width:0}
+.buyer-onboarding li:before{content:counter(onboarding,decimal-leading-zero);display:block;color:#176d70;font-weight:750;font-size:1.45rem;margin-bottom:10px}
+.buyer-onboarding li strong{font-size:1.05rem}.buyer-onboarding li p{font-size:.92rem;color:#405c60;margin:6px 0;line-height:1.5}
+.buyer-onboarding>.muted{font-size:.82rem}
+@media(max-width:650px){.buyer-benefits{gap:12px}.buyer-benefits p{font-size:.9rem}.writing-comparison{grid-template-columns:1fr;padding:12px}.writing-before,.writing-after{padding:13px}.buyer-onboarding ol{grid-template-columns:1fr;gap:0}.buyer-onboarding li{display:grid;grid-template-columns:42px 1fr;gap:4px 10px}.buyer-onboarding li:before{grid-row:span 2;margin:0}.buyer-onboarding li p{grid-column:2;margin:0}.conv-hero-copy>p{font-size:.94rem}}
+html[data-text-size="200"] .buyer-benefits,html[data-text-size="200"] .writing-comparison,html[data-text-size="200"] .buyer-onboarding ol{grid-template-columns:1fr}
+html[data-contrast=high] .writing-comparison,html[data-contrast=high] .writing-before,html[data-contrast=high] .writing-after,html[data-contrast=high] .writing-tabs button{background:#000!important;color:#fff!important;border-color:#fff!important}
+html[data-contrast=high] .buyer-value *,html[data-contrast=high] .writing-showcase *,html[data-contrast=high] .buyer-onboarding *{color:#fff!important}
+html[data-contrast=high] .writing-tabs button[aria-pressed=true]{border:2px solid #ffdf69!important}
+@media(prefers-reduced-motion:reduce){.writing-after{animation:none!important}}
