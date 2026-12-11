@@ -563,3 +563,14 @@ html[data-contrast=high] .context-order,html[data-contrast=high] .context-settin
 html[data-contrast=high] .context-order *,html[data-contrast=high] .context-setting *,html[data-contrast=high] .context-automation{color:#fff!important}
 html[data-contrast=high] .context-switch:before{background:#555!important;border:1px solid #fff}html[data-contrast=high] .context-switch[aria-checked=true]:before{background:#ffdf69!important}html[data-contrast=high] .context-switch[aria-checked=true] span{background:#000!important}
 @media(prefers-reduced-motion:reduce){.context-switch:before,.context-switch span{transition:none!important}}
+
+/* Chat history: explicit expansion, native page scrolling on touch screens */
+.chat-history{flex:none;width:100%;color:#405c60}
+.chat-history summary{display:list-item;cursor:pointer;min-height:44px;align-content:center;text-align:center;font-size:.82rem;font-weight:650;color:#075e54;padding:6px 8px;list-style-position:inside}
+.chat-history-body{display:flex;flex-direction:column;gap:12px;padding:8px 0 12px;margin-bottom:4px;border-bottom:1px solid #b6cecb}
+@media(max-width:760px),(pointer:coarse){
+  .chat-phone .chat-log{height:auto;min-height:0;max-height:none;overflow:visible;overscroll-behavior:auto;touch-action:pan-y}
+  .chat-phone{touch-action:pan-y}
+  .chat-history-body{overflow:visible;max-height:none}
+}
+html[data-contrast=high] .chat-history summary{color:#fff!important}
